@@ -13,6 +13,7 @@ BASE_URL = "https://fs.plus.net.bd/"
 START_PATHS = ["Movies/"]          # only the Movies section is collected
 REFERER_URL = "https://fs.plus.net.bd/"
 OUTPUT_FILE = "movies.json"
+STATUS_FILE = "status.txt"
 ID_MAP_FILE = "movie_ids.json"  # permanent map: video link -> app id (used for deep links)
 # App ids are sequential numbers starting at 400001. They never start with "1"
 # (custom list), "2" (movie_capture) or "3" (Movie-ftb), so ids never clash across playlists.
@@ -171,9 +172,65 @@ def assign_app_ids(movies):
     with open(ID_MAP_FILE, "w", encoding="utf-8") as f:
         json.dump({"next_id": next_id, "ids": ids}, f, ensure_ascii=False, indent=0, sort_keys=True)
     print(f"App ids: {len(new_movies)} new, {len(ids)} total, next id {next_id}")
+    return len(new_movies), len(ids), next_id
+
+
+def write_status(movies, new_count, total_ids, next_id, elapsed):
+    from collections import Counter
+    now = datetime.now(BD_TZ)
+    def part(m, i):
+        p = urllib.parse.urlsplit(movie_key(m)).path.strip("/").split("/")
+        return p[i] if len(p) > i else "Other"
+    cats = Counter(part(m, 1) for m in movies)
+    years = Counter(part(m, 2) for m in movies)
+    exts = Counter(os.path.splitext(movie_key(m))[1].lower().lstrip(".") or "?" for m in movies)
+    with_img = sum(1 for m in movies if m.get("img"))
+    ids_sorted = sorted(int(m["id"]) for m in movies)
+    w = 34
+    lines = []
+    add = lines.append
+    add("=" * 50)
+    add("  fs.plus.net.bd Movie List - Status")
+    add("=" * 50)
+    add(f"{'Last updated (BD time)':<{w}}: {now.strftime('%d-%b-%Y %I:%M:%S %p')}")
+    add(f"{'Source':<{w}}: {BASE_URL}{', '.join(START_PATHS)}")
+    add(f"{'Scrape time':<{w}}: {int(elapsed // 60)} min {int(elapsed % 60)} sec")
+    add("")
+    add("--- Summary ---")
+    add(f"{'Total movies':<{w}}: {len(movies)}")
+    add(f"{'New movies this run':<{w}}: {new_count}")
+    add(f"{'Movies with poster':<{w}}: {with_img}")
+    add(f"{'Movies without poster':<{w}}: {len(movies) - with_img}")
+    add(f"{'Total ids ever given':<{w}}: {total_ids}")
+    add(f"{'Lowest / highest id in list':<{w}}: {ids_sorted[0]} / {ids_sorted[-1]}")
+    add(f"{'Next new id':<{w}}: {next_id}")
+    add(f"{'Newest movie':<{w}}: {movies[0]['title']} ({movies[0]['date']})")
+    add("")
+    add("--- Movies by category ---")
+    for k, v in cats.most_common():
+        add(f"{k:<{w}}: {v}")
+    add("")
+    add("--- Movies by year folder ---")
+    for k in sorted(years, reverse=True):
+        add(f"{k:<{w}}: {years[k]}")
+    add("")
+    add("--- Movies by file type ---")
+    for k, v in exts.most_common():
+        add(f"{k:<{w}}: {v}")
+    add("")
+    add("--- Files ---")
+    for f in (OUTPUT_FILE, ID_MAP_FILE):
+        size = os.path.getsize(f) / (1024 * 1024) if os.path.exists(f) else 0
+        add(f"{f:<{w}}: {size:.2f} MB")
+    add("=" * 50)
+    with open(STATUS_FILE, "w", encoding="utf-8") as f:
+        f.write("\n".join(lines) + "\n")
+    print(f"Status saved to {STATUS_FILE}")
 
 
 def main():
+    import time
+    started = time.time()
     print("=== Movie Scraping Started (fs.plus.net.bd) ===")
     seen, all_movies = set(), []
     for m in crawl():
@@ -185,10 +242,11 @@ def main():
         print("[!] No movies found - keeping the existing movies.json")
         return
     all_movies.sort(key=lambda x: parse_date(x.get("date")), reverse=True)
-    assign_app_ids(all_movies)
+    new_count, total_ids, next_id = assign_app_ids(all_movies)
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         json.dump(all_movies, f, ensure_ascii=False, indent=2)
     print(f"Total {len(all_movies)} movies saved to {OUTPUT_FILE}")
+    write_status(all_movies, new_count, total_ids, next_id, time.time() - started)
 
 
 if __name__ == "__main__":
