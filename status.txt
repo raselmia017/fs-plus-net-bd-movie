@@ -1,0 +1,57 @@
+==================================================
+  fs.plus.net.bd Movie List - Status
+==================================================
+Last updated (BD time)            : 17-Dec-2026 12:50:30 AM
+Source                            : https://fs.plus.net.bd/Movies/
+Scrape time                       : 7 min 24 sec
+
+--- Summary ---
+Total movies                      : 17270
+New movies this run               : 0
+Movies with poster                : 891
+Movies without poster             : 16379
+Total ids ever given              : 17270
+Lowest / highest id in list       : 400001 / 417270
+Next new id                       : 417271
+Newest movie                      : My Hero Academia - Two Heroes (2018) (16-Dec-2026 05:38:00pm)
+
+--- Movies by category ---
+English                           : 9955
+Hindi                             : 2565
+Foreign                           : 1589
+Asian                             : 1488
+South-Indian                      : 1431
+Indian-Bangla                     : 242
+
+--- Movies by year folder ---
+No-Year                           : 1
+2027                              : 2
+2026                              : 1581
+2025                              : 2013
+2024                              : 887
+2023                              : 1155
+2022                              : 1031
+2021                              : 753
+2020                              : 600
+2019                              : 686
+2018                              : 557
+2017                              : 869
+2016                              : 1077
+2015                              : 462
+2014                              : 417
+2013                              : 464
+2012                              : 396
+2011                              : 448
+2000-2010                         : 2268
+1900-1999                         : 1603
+
+--- Movies by file type ---
+mp4                               : 17080
+mkv                               : 187
+avi                               : 2
+m4v                               : 1
+
+--- Files ---
+movies.json                       : 4.93 MB
+movie_ids.json                    : 2.00 MB
+==================================================
