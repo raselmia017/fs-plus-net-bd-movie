@@ -1,57 +1,57 @@
 ==================================================
   fs.plus.net.bd Movie List - Status
 ==================================================
-Last updated (BD time)            : 17-Dec-2026 06:43:44 PM
+Last updated (BD time)            : 18-Dec-2026 12:38:31 AM
 Source                            : https://fs.plus.net.bd/Movies/
-Scrape time                       : 7 min 58 sec
+Scrape time                       : 8 min 25 sec
 
 --- Summary ---
-Total movies                      : 17301
-New movies this run               : 0
+Total movies                      : 17317
+New movies this run               : 20
 Movies with poster                : 891
-Movies without poster             : 16410
-Total ids ever given              : 17303
-Lowest / highest id in list       : 400001 / 417303
-Next new id                       : 417304
-Newest movie                      : Confessions Of A Shaman (2026) (17-Dec-2026 06:25:00am)
+Movies without poster             : 16426
+Total ids ever given              : 17323
+Lowest / highest id in list       : 400001 / 417323
+Next new id                       : 417324
+Newest movie                      : Digimon Adventure - Last Evolution Kizuna (2020) (17-Dec-2026 06:15:00pm)
 
 --- Movies by category ---
-English                           : 9983
-Hindi                             : 2565
-Foreign                           : 1590
-Asian                             : 1490
-South-Indian                      : 1431
+English                           : 9984
+Hindi                             : 2566
+Foreign                           : 1589
+Asian                             : 1502
+South-Indian                      : 1434
 Indian-Bangla                     : 242
 
 --- Movies by year folder ---
 No-Year                           : 1
 2027                              : 2
-2026                              : 1610
-2025                              : 2015
-2024                              : 887
-2023                              : 1155
-2022                              : 1031
-2021                              : 753
-2020                              : 600
+2026                              : 1611
+2025                              : 2016
+2024                              : 889
+2023                              : 1154
+2022                              : 1032
+2021                              : 754
+2020                              : 601
 2019                              : 686
-2018                              : 557
+2018                              : 558
 2017                              : 869
-2016                              : 1077
+2016                              : 1076
 2015                              : 462
 2014                              : 417
-2013                              : 464
-2012                              : 396
+2013                              : 465
+2012                              : 397
 2011                              : 448
-2000-2010                         : 2268
-1900-1999                         : 1603
+2000-2010                         : 2270
+1900-1999                         : 1609
 
 --- Movies by file type ---
-mp4                               : 17108
-mkv                               : 189
+mp4                               : 17117
+mkv                               : 196
 m4v                               : 2
 avi                               : 2
 
 --- Files ---
-movies.json                       : 4.94 MB
+movies.json                       : 4.95 MB
 movie_ids.json                    : 2.01 MB
 ==================================================
