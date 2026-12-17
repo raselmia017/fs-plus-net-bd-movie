@@ -1,22 +1,22 @@
 ==================================================
   fs.plus.net.bd Movie List - Status
 ==================================================
-Last updated (BD time)            : 17-Dec-2026 12:50:30 AM
+Last updated (BD time)            : 17-Dec-2026 06:45:16 AM
 Source                            : https://fs.plus.net.bd/Movies/
-Scrape time                       : 7 min 24 sec
+Scrape time                       : 6 min 25 sec
 
 --- Summary ---
-Total movies                      : 17270
-New movies this run               : 0
+Total movies                      : 17271
+New movies this run               : 1
 Movies with poster                : 891
-Movies without poster             : 16379
-Total ids ever given              : 17270
-Lowest / highest id in list       : 400001 / 417270
-Next new id                       : 417271
-Newest movie                      : My Hero Academia - Two Heroes (2018) (16-Dec-2026 05:38:00pm)
+Movies without poster             : 16380
+Total ids ever given              : 17271
+Lowest / highest id in list       : 400001 / 417271
+Next new id                       : 417272
+Newest movie                      : Avengers - Doomsday (2026) (16-Dec-2026 08:44:00pm)
 
 --- Movies by category ---
-English                           : 9955
+English                           : 9956
 Hindi                             : 2565
 Foreign                           : 1589
 Asian                             : 1488
@@ -26,7 +26,7 @@ Indian-Bangla                     : 242
 --- Movies by year folder ---
 No-Year                           : 1
 2027                              : 2
-2026                              : 1581
+2026                              : 1582
 2025                              : 2013
 2024                              : 887
 2023                              : 1155
@@ -47,7 +47,7 @@ No-Year                           : 1
 
 --- Movies by file type ---
 mp4                               : 17080
-mkv                               : 187
+mkv                               : 188
 avi                               : 2
 m4v                               : 1
 
