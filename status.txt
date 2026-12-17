@@ -1,33 +1,33 @@
 ==================================================
   fs.plus.net.bd Movie List - Status
 ==================================================
-Last updated (BD time)            : 17-Dec-2026 06:45:16 AM
+Last updated (BD time)            : 17-Dec-2026 12:48:24 PM
 Source                            : https://fs.plus.net.bd/Movies/
-Scrape time                       : 6 min 25 sec
+Scrape time                       : 6 min 44 sec
 
 --- Summary ---
-Total movies                      : 17271
-New movies this run               : 1
+Total movies                      : 17301
+New movies this run               : 32
 Movies with poster                : 891
-Movies without poster             : 16380
-Total ids ever given              : 17271
-Lowest / highest id in list       : 400001 / 417271
-Next new id                       : 417272
-Newest movie                      : Avengers - Doomsday (2026) (16-Dec-2026 08:44:00pm)
+Movies without poster             : 16410
+Total ids ever given              : 17303
+Lowest / highest id in list       : 400001 / 417303
+Next new id                       : 417304
+Newest movie                      : Confessions Of A Shaman (2026) (17-Dec-2026 06:25:00am)
 
 --- Movies by category ---
-English                           : 9956
+English                           : 9983
 Hindi                             : 2565
-Foreign                           : 1589
-Asian                             : 1488
+Foreign                           : 1590
+Asian                             : 1490
 South-Indian                      : 1431
 Indian-Bangla                     : 242
 
 --- Movies by year folder ---
 No-Year                           : 1
 2027                              : 2
-2026                              : 1582
-2025                              : 2013
+2026                              : 1610
+2025                              : 2015
 2024                              : 887
 2023                              : 1155
 2022                              : 1031
@@ -46,12 +46,12 @@ No-Year                           : 1
 1900-1999                         : 1603
 
 --- Movies by file type ---
-mp4                               : 17080
-mkv                               : 188
+mp4                               : 17108
+mkv                               : 189
+m4v                               : 2
 avi                               : 2
-m4v                               : 1
 
 --- Files ---
-movies.json                       : 4.93 MB
-movie_ids.json                    : 2.00 MB
+movies.json                       : 4.94 MB
+movie_ids.json                    : 2.01 MB
 ==================================================
