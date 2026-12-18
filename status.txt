@@ -1,23 +1,23 @@
 ==================================================
   fs.plus.net.bd Movie List - Status
 ==================================================
-Last updated (BD time)            : 18-Dec-2026 12:38:31 AM
+Last updated (BD time)            : 18-Dec-2026 06:44:30 AM
 Source                            : https://fs.plus.net.bd/Movies/
-Scrape time                       : 8 min 25 sec
+Scrape time                       : 6 min 52 sec
 
 --- Summary ---
-Total movies                      : 17317
-New movies this run               : 20
+Total movies                      : 17318
+New movies this run               : 2
 Movies with poster                : 891
-Movies without poster             : 16426
-Total ids ever given              : 17323
-Lowest / highest id in list       : 400001 / 417323
-Next new id                       : 417324
-Newest movie                      : Digimon Adventure - Last Evolution Kizuna (2020) (17-Dec-2026 06:15:00pm)
+Movies without poster             : 16427
+Total ids ever given              : 17325
+Lowest / highest id in list       : 400001 / 417325
+Next new id                       : 417326
+Newest movie                      : Leo (2023) (17-Dec-2026 08:47:00pm)
 
 --- Movies by category ---
 English                           : 9984
-Hindi                             : 2566
+Hindi                             : 2567
 Foreign                           : 1589
 Asian                             : 1502
 South-Indian                      : 1434
@@ -34,7 +34,7 @@ No-Year                           : 1
 2021                              : 754
 2020                              : 601
 2019                              : 686
-2018                              : 558
+2018                              : 559
 2017                              : 869
 2016                              : 1076
 2015                              : 462
@@ -46,7 +46,7 @@ No-Year                           : 1
 1900-1999                         : 1609
 
 --- Movies by file type ---
-mp4                               : 17117
+mp4                               : 17118
 mkv                               : 196
 m4v                               : 2
 avi                               : 2
