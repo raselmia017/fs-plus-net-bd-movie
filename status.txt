@@ -1,22 +1,22 @@
 ==================================================
   fs.plus.net.bd Movie List - Status
 ==================================================
-Last updated (BD time)            : 18-Dec-2026 12:47:18 PM
+Last updated (BD time)            : 18-Dec-2026 06:45:27 PM
 Source                            : https://fs.plus.net.bd/Movies/
-Scrape time                       : 6 min 58 sec
+Scrape time                       : 8 min 9 sec
 
 --- Summary ---
-Total movies                      : 17318
+Total movies                      : 17319
 New movies this run               : 2
 Movies with poster                : 891
-Movies without poster             : 16427
-Total ids ever given              : 17327
-Lowest / highest id in list       : 400001 / 417327
-Next new id                       : 417328
-Newest movie                      : Scene (2026) (18-Dec-2026 05:26:00am)
+Movies without poster             : 16428
+Total ids ever given              : 17329
+Lowest / highest id in list       : 400001 / 417329
+Next new id                       : 417330
+Newest movie                      : Avengers - Doomsday (2026) (18-Dec-2026 09:57:00am)
 
 --- Movies by category ---
-English                           : 9984
+English                           : 9985
 Hindi                             : 2567
 Foreign                           : 1589
 Asian                             : 1502
@@ -26,7 +26,7 @@ Indian-Bangla                     : 242
 --- Movies by year folder ---
 No-Year                           : 1
 2027                              : 2
-2026                              : 1611
+2026                              : 1612
 2025                              : 2016
 2024                              : 889
 2023                              : 1154
@@ -47,7 +47,7 @@ No-Year                           : 1
 
 --- Movies by file type ---
 mp4                               : 17117
-mkv                               : 197
+mkv                               : 198
 m4v                               : 2
 avi                               : 2
 
