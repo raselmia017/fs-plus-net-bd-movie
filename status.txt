@@ -1,19 +1,19 @@
 ==================================================
   fs.plus.net.bd Movie List - Status
 ==================================================
-Last updated (BD time)            : 19-Dec-2026 12:42:53 AM
+Last updated (BD time)            : 19-Dec-2026 06:43:17 AM
 Source                            : https://fs.plus.net.bd/Movies/
-Scrape time                       : 9 min 43 sec
+Scrape time                       : 6 min 37 sec
 
 --- Summary ---
 Total movies                      : 17319
-New movies this run               : 0
+New movies this run               : 1
 Movies with poster                : 891
 Movies without poster             : 16428
-Total ids ever given              : 17329
-Lowest / highest id in list       : 400001 / 417329
-Next new id                       : 417330
-Newest movie                      : Avengers - Doomsday (2026) (18-Dec-2026 09:57:00am)
+Total ids ever given              : 17330
+Lowest / highest id in list       : 400001 / 417330
+Next new id                       : 417331
+Newest movie                      : The Hypnosis (2021) (18-Dec-2026 09:32:00pm)
 
 --- Movies by category ---
 English                           : 9985
@@ -46,8 +46,8 @@ No-Year                           : 1
 1900-1999                         : 1609
 
 --- Movies by file type ---
-mp4                               : 17117
-mkv                               : 198
+mp4                               : 17116
+mkv                               : 199
 m4v                               : 2
 avi                               : 2
 
