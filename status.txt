@@ -1,13 +1,13 @@
 ==================================================
   fs.plus.net.bd Movie List - Status
 ==================================================
-Last updated (BD time)            : 19-Dec-2026 06:43:17 AM
+Last updated (BD time)            : 19-Dec-2026 12:40:51 PM
 Source                            : https://fs.plus.net.bd/Movies/
-Scrape time                       : 6 min 37 sec
+Scrape time                       : 7 min 45 sec
 
 --- Summary ---
 Total movies                      : 17319
-New movies this run               : 1
+New movies this run               : 0
 Movies with poster                : 891
 Movies without poster             : 16428
 Total ids ever given              : 17330
